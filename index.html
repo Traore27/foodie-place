@@ -18,6 +18,15 @@
                     <li><a href="#">A propros</a></li>
                 </ul>
             </nav>
+            <div class="panier" onclick="ouvrirPanier()">
+                        🛒 <span id="compteur">0</span>
+            </div>
+            <div id="panier-detail" style="display:none;">
+                    <h3>Mon Panier</h3>
+                    <ul id="liste-panier"></ul>
+                    <p>Total : <span id="total">0</span> FCFA</p>
+                    <button onclick="fermerPanier()">Fermer</button>
+            </div>
     </header>
     <section class="hero">
         <div class="hero-texte">
@@ -32,43 +41,43 @@
             <img src="images/pizza.jpg" alt="Pizza">
             <h3>Pizza</h3>
             <p>3500 FCFA</p>
-            <button>Commander</button>
+            <button onclick="ajouterAuPanier('Pizza', 3500)">Commander</button>
         </div>
         <div class="plat">
             <img src="images/burger.jpg" alt="Burger">
             <h3>Burger</h3>
             <p>2000 FCFA</p>
-            <button>Commander</button>
+            <button onclick="ajouterAuPanier('Burger', 2000)">Commander</button>
         </div>
         <div class="plat">
             <img src="images/garba.jpg" alt="Garba">
             <h3>Garba</h3>
             <p>500 FCFA</p>
-            <button>Commander</button>
+            <button onclick="ajouterAuPanier('Garba', 500)">Commander</button>
         </div>
         <div class="plat">
             <img src="images/alloco.jpg" alt="Alloco">
             <h3>Alloco</h3>
             <p>1000 FCFA</p>
-            <button>Commander</button>
+            <button onclick="ajouterAuPanier('Alloco', 1000)">Commander</button>
         </div>
         <div class="plat">
             <img src="images/frites.jpg" alt="Frites">
             <h3>Frites</h3>
             <p>1000 FCFA</p>
-            <button>Commander</button>
+            <button onclick="ajouterAuPanier('Frites', 1000)">Commander</button>
         </div>
         <div class="plat">
             <img src="images/poulet.jpg" alt="Poulet">
             <h3>Poulet</h3>
             <p>1000 FCFA</p>
-            <button>Commander</button>
+            <button onclick="ajouterAuPanier('Poulet', 1000)">Commander</button>
         </div>
         <div class="plat">
             <img src="images/brochette.jpg" alt="Brochette">
             <h3>Brochette</h3>
             <p>1000 FCFA</p>
-            <button>Commander</button>
+            <button onclick="ajouterAuPanier('Brochette', 1000)">Commander</button>
         </div>
     </section>
     <footer>
@@ -87,5 +96,6 @@
             <p>Samedi - Dimanche : 9h - 23h</p>
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
